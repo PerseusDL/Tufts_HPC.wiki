@@ -1,7 +1,7 @@
 # Unix commands for interacting with the cluster
 Login
 
-	ssh mroman01@login.cluster.tufts.edu
+	ssh tuftsID@login.cluster.tufts.edu
 
 See paths where network drives are mounted
 
@@ -9,7 +9,7 @@ See paths where network drives are mounted
 
 Copy a file to storage
 
-	scp script.py mroman01@login.cluster.tufts.edu:/cluster/tufts/perseus_arabic/
+	scp script.py tuftsID@login.cluster.tufts.edu:/cluster/tufts/perseus_arabic/
 
 # Getting data and scripts on the cluster
 
@@ -20,7 +20,7 @@ github for scripts
 
 URL: login.cluster.tufts.edu
 Folder: cluster/tufts/perseus_arabic
-UserId: mroman01
+UserId: tuftsID
 Library: 2( SCP )
 
 # Setup symbolic link for rsync
@@ -31,11 +31,11 @@ Path to network storage where data is stored.
 
 Path in home directory that will map to network storage path.
 
-	/cluster/home/roman01/cluster/tufts/perseus_arabic
+	/cluster/home/tuftsID/cluster/tufts/perseus_arabic
 
 Create symbolic link to make this happen.
 
-	ln -s /cluster/tufts/perseus_arabic /cluster/home/roman01/cluster/tufts/perseus_arabic
+	ln -s /cluster/tufts/perseus_arabic /cluster/home/tuftsID/cluster/tufts/perseus_arabic
 
 
 
